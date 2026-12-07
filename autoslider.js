@@ -1,5 +1,7 @@
 document.getElementById("as").innerHTML=`
-<div class='scroll-container'>     
+<div class='scroll-container'>
+<a href='/spark/ikktuhovenmutiyare.html'><img src='/punjabi/ikktuhovenmutiyare.png' id='size'></a>
+<a href='/spark/janatabar.html'><img src='/south/janatabar.png' id='size'></a>
 <a href='/spark/baththa.html'><img src='/south/baththa.png' id='size'></a> 
 <a href='/spark/chernobyl.html'><img src='/images/chernobyl.png' id='size'></a> 
 <a href='/spark/writtenanddirectedbygod.html'><img src='/south/writtenanddirectedbygod.png' id='size'></a> 
