@@ -1,4 +1,4 @@
-function janatabarjs(){
+function jailerjs(){
 return `
 <div id='gallery' class='gallery'> 
 <div class='image-item'>
