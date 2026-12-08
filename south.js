@@ -3,6 +3,10 @@ document.getElementById("export").innerHTML=`
 <div id='gallery' class='gallery'>    <!--2025-->   
 
 <div class='image-item'>           
+ <img src='/south/imgame.png' alt='I'M GAME' onclick='imgame();' class='effect'> <p>I'M GAME<BR>(2026)</p>     
+</div>
+
+<div class='image-item'>           
  <img src='/south/irumudi.png' alt='IRUMUDI' onclick='irumudi();' class='effect'> <p>IRUMUDI<BR>(2026)</p>     
 </div>
 
